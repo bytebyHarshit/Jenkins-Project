@@ -52,16 +52,16 @@ pipeline {
 
                 sh '''
                     rsync -av \
-                    index.html.deploy /var/www/jenkins-live-demo/index.html.tmp
+                    index.html.deploy /var/www/Jenkins-Project/index.html.tmp
 
                     rsync -av \
-                    style.css /var/www/jenkins-live-demo/style.css
+                    style.css /var/www/Jenkins-Project/style.css
 
-                    mv /var/www/jenkins-live-demo/index.html.tmp \
-                    /var/www/jenkins-live-demo/index.html
+                    mv /var/www/Jenkins-Project/index.html.tmp \
+                    /var/www/Jenkins-Project/index.html
 
-                    chmod 644 /var/www/jenkins-live-demo/index.html
-                    chmod 644 /var/www/jenkins-live-demo/style.css
+                    chmod 644 /var/www/Jenkins-Project/index.html
+                    chmod 644 /var/www/Jenkins-Project/style.css
                 '''
             }
         }
